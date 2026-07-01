@@ -1,0 +1,8 @@
+Sales Summary
+----------------------------
+Details:
+  jan.txt: GH₵1,000.00
+  feb.txt: GH₵3,000.00
+  mar.txt: GH₵6,500.00
+
+ Total Sales: GH₵10,500.00
